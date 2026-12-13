@@ -14,5 +14,6 @@
 ## Contributions & Collaborative Projects
 | Project | Description | Links |
 | :--- | :--- | :--- |
-| **NeuroDots** | An artificial life simulation where neural network-driven dots evolve through a genetic algorithm to survive. | https://github.com/quiz11/NeuroDots |
+| **NeuroDots** | Desktop artificial life simulation built with Java and JavaFX where neural network-driven agents evolve through a genetic algorithm to seek food, reproduce, and survive.| https://github.com/quiz11/NeuroDots |
+| **ShardFall** | Desktop 2D strategy game built with Python and Pygame for defending a base crystal against escalating enemy waves using towers and walls. | https://github.com/77damian/ShardFall |
 
