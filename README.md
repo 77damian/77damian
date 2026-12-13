@@ -5,9 +5,10 @@
 ## Personal Projects
 | Project | Description | Links |
 | :--- | :--- | :--- |
-| **FaceAttendance** | Student face recognition and attendance tracking system using a camera. | https://github.com/77damian/FaceAttendance |
-| **CryptoAlert** | An automated cryptocurrency tracking system that monitors market changes and triggers personalized email alerts when when prices reach a set target. | https://github.com/77damian/CryptoAlert |
+| **FaceAttendance** | Real-time face detection and recognition desktop application built with Java 21, JavaFX, OpenCV for automated student attendance tracking, database management, and live statistics. | https://github.com/77damian/FaceAttendance |
+| **CryptoAlert** | Automated cryptocurrency tracking web application built with Python, FastAPI, SQLAlchemy, and Bootstrap 5 for monitoring market prices, managing custom alerts, and sending email notifications. | https://github.com/77damian/CryptoAlert |
 | **HotelManagementSystem** | Desktop hotel management application built with Python, PyQt5, and PostgreSQL for handling room bookings, guests, services, and invoicing | https://github.com/77damian/HotelManagementSystem |
+| **RawViewer** | RAW image viewer and converter built with C++, SFML, Dear ImGui, and LibRaw for interactive photo development, live luminance histograms, and multi-preset comparison. | https://github.com/77damian/RawViewer |
 | **GravitySimulator** | Simple 2D physics simulator of gravitational attraction between objects. | https://github.com/77damian/GravitySimulator |
 
 ## Contributions & Collaborative Projects
